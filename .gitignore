@@ -1,0 +1,23 @@
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# Laragon
+*.log
+
+# Resolved files
+*.resolved
+
+# Dependencies (if any)
+/vendor/
+/node_modules/
+
+# Uploads (user-generated content)
+/uploads/*
+!/uploads/.gitkeep

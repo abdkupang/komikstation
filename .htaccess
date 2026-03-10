@@ -1,0 +1,35 @@
+RewriteEngine On
+
+# Redirect to HTTPS (optional, uncomment if using SSL)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Clean URLs: /comic/slug -> comic.php?slug=slug
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^comic/([a-z0-9\-]+)/?$ comic.php?slug=$1 [L,QSA]
+
+# Reader: /read/slug/chapter-num -> reader.php?slug=slug&chapter=num
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^read/([a-z0-9\-]+)/([0-9\.]+)/?$ reader.php?slug=$1&chapter=$2 [L,QSA]
+
+# Browse: /browse -> browse.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^browse/?$ browse.php [L,QSA]
+
+# Search: /search -> search.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^search/?$ search.php [L,QSA]
+
+# Prevent directory listing
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
