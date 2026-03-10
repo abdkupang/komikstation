@@ -60,7 +60,7 @@ Halaman baca komik yang clean dan nyaman untuk membaca chapter.
 1. **Clone repository**
 
    ```bash
-   git clone https://github.com/USERNAME/komikstation.git
+   git clone https://github.com/abdkupang/komikstation.git
    ```
 
 2. **Pindahkan ke direktori web server**
