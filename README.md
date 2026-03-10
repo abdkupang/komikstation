@@ -173,13 +173,30 @@ KomikStation menggunakan desain dark theme premium dengan:
 
 ## 📝 Lisensi
 
-Project ini dibuat untuk keperluan pembelajaran dan bersifat open-source.
+Project ini dilisensikan di bawah **MIT License** — lihat file [LICENSE](LICENSE) untuk detail lengkap.
+
+---
+
+## 🤝 Kontribusi
+
+Kontribusi sangat diterima! Silakan baca [CONTRIBUTING.md](CONTRIBUTING.md) untuk panduan berkontribusi.
+
+Pastikan juga untuk membaca [Kode Etik](CODE_OF_CONDUCT.md) kami.
+
+---
+
+## 🔒 Keamanan
+
+Untuk melaporkan kerentanan keamanan, silakan baca [SECURITY.md](SECURITY.md).
 
 ---
 
 ## 👨‍💻 Author
 
-**Abdillah**
+**Abdillah Mukhair Ismail**
+
+- GitHub: [@abdkupang](https://github.com/abdkupang)
+- Email: abdkupang46@gmail.com
 
 ---
 
