@@ -171,6 +171,12 @@ KomikStation menggunakan desain dark theme premium dengan:
 
 ---
 
+## 🏷️ Tags
+
+`php` `php-native` `mysql` `mariadb` `vanilla-css` `html5` `vanilla-javascript` `dark-theme` `manga-reader` `komik-online` `glassmorphism` `responsive-design`
+
+---
+
 ## 📝 Lisensi
 
 Project ini dilisensikan di bawah **MIT License** — lihat file [LICENSE](LICENSE) untuk detail lengkap.
